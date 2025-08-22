@@ -1,0 +1,207 @@
+body {
+    background: url(images/OIP.webp);
+    background-position: center;
+    background-size: cover;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+h1{
+    color: white;
+    font-family: sans-serif;
+    margin-left: 47%;
+    font-size: 45px;
+    padding-top: 50px;
+}
+p{
+    color: white;
+    
+}
+/*------------------------------------Nav Bar-----------------------------------------*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    background-color: #777;
+    display: flex;
+    align-items: center; 
+    padding: 10px 20px;
+}
+
+.logo img {
+    width: 60px; 
+    height: auto;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+   gap: 50px;
+   margin-left: 45%
+}
+
+.nav-links li {
+    display: flex;
+
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+    color: black;
+}
+/*------------------------------------About Box-----------------------------------------*/
+.about-box {
+     background-color: rgba(211, 211, 211, 0.8); 
+    padding: 20px;
+    width: 80%;
+    margin: 40px auto;
+    border-radius: 8px;
+    border-color: red;
+    font-size: 18px;
+    text-align: center;
+    font-family: sans-serif
+}
+/*------------------------------------Car Box-----------------------------------------*/
+.car-card {
+    background-color: rgba(255, 255, 255, 0.8); /* white box */
+    border-radius: 12px;
+    padding: 20px;
+    max-width: 900px;
+    margin: 30px auto;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+}
+
+.car-main {
+    display: flex;
+    gap: 20px; /
+}
+
+.car-image {
+    width: 320px;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.car-details {
+    flex: 1;
+}
+
+.car-name {
+    font-size: 24px;
+    margin: 0;
+}
+
+.car-year {
+    font-size: 16px;
+    color: #555;
+    margin: 5px 0;
+}
+
+.car-price {
+    font-size: 16px;
+    margin: 5px 0;
+    color: #555;
+}
+.car-km{
+    font-size: 16px;
+    margin: 5px 0;
+    color: #555;
+}
+
+.car-models {
+    font-size: 14px;
+    color: #777;
+    margin: 5px 0;
+}
+
+.car-description {
+    font-size: 14px;
+    margin-top: 10px;
+    color: #333;
+}
+
+.car-gallery {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.gallery-img {
+    width: 100px;
+    height: 70px;
+    border-radius: 6px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.gallery-img:hover {
+    transform: scale(4);
+    cursor: pointer;
+}
+/*------------------------------------Contact Page-----------------------------------------*/
+.contact-page {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-page h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.contact-info p {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 30px;
+    color: white;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.contact-form button {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: grey;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: #333;
+}
+
